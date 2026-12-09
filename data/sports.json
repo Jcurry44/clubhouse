@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T21:11:20Z",
-  "window": {"from":"2026-10-09","to":"2027-01-07"},
+  "generatedAt": "2026-12-09T16:01:56Z",
+  "window": {"from":"2026-10-10","to":"2027-01-08"},
   "sources": [
-    {"id":"espn-nfl","label":"ESPN NFL (Bills)","ok":true,"fetchedAt":"2026-12-08T21:11:20Z","error":null,"itemCount":20},
-    {"id":"nhl-web","label":"NHL api-web (Sabres)","ok":true,"fetchedAt":"2026-12-08T21:11:20Z","error":null,"itemCount":88},
-    {"id":"mlb-stats","label":"MLB StatsAPI (Bisons)","ok":true,"fetchedAt":"2026-12-08T21:11:20Z","error":null,"itemCount":0}
+    {"id":"espn-nfl","label":"ESPN NFL (Bills)","ok":true,"fetchedAt":"2026-12-09T16:01:56Z","error":null,"itemCount":20},
+    {"id":"nhl-web","label":"NHL api-web (Sabres)","ok":true,"fetchedAt":"2026-12-09T16:01:56Z","error":null,"itemCount":88},
+    {"id":"mlb-stats","label":"MLB StatsAPI (Bisons)","ok":true,"fetchedAt":"2026-12-09T16:01:56Z","error":null,"itemCount":0}
   ],
   "teams": {
-    "bills": {"id":"bills","name":"Buffalo Bills","short":"Bills","abbr":"BUF","league":"NFL","tag":"NFL","season":"2026","phase":"regular","record":"10-2","recordDetail":{"w":10,"l":2,"t":0,"otl":null},"standing":"1st in AFC East","streak":"L1","stale":false,"asOf":"2026-12-08T21:11:20Z","nextGameId":"nfl-401873122","lastGameId":"nfl-401873105"},
-    "sabres": {"id":"sabres","name":"Buffalo Sabres","short":"Sabres","abbr":"BUF","league":"NHL","tag":"NHL","season":"2026-27","phase":"regular","record":"13-12-5","recordDetail":{"w":13,"l":12,"t":null,"otl":5},"standing":"6th in Atlantic","streak":"L1","stale":false,"asOf":"2026-12-08T21:11:20Z","nextGameId":"nhl-2026020499","lastGameId":"nhl-2026020481"},
-    "bisons": {"id":"bisons","name":"Buffalo Bisons","short":"Bisons","abbr":"BUF","league":"MiLB · Triple-A","tag":"AAA","season":"2026","phase":"offseason","record":"68-79","recordDetail":{"w":68,"l":79,"t":null,"otl":null},"standing":"7th in IL East","streak":"L2","stale":false,"asOf":"2026-12-08T21:11:20Z","nextGameId":null,"lastGameId":null}
+    "bills": {"id":"bills","name":"Buffalo Bills","short":"Bills","abbr":"BUF","league":"NFL","tag":"NFL","season":"2026","phase":"regular","record":"10-2","recordDetail":{"w":10,"l":2,"t":0,"otl":null},"standing":"1st in AFC East","streak":"L1","stale":false,"asOf":"2026-12-09T16:01:56Z","nextGameId":"nfl-401873122","lastGameId":"nfl-401873105"},
+    "sabres": {"id":"sabres","name":"Buffalo Sabres","short":"Sabres","abbr":"BUF","league":"NHL","tag":"NHL","season":"2026-27","phase":"regular","record":"13-12-5","recordDetail":{"w":13,"l":12,"t":null,"otl":5},"standing":"6th in Atlantic","streak":"L1","stale":false,"asOf":"2026-12-09T16:01:56Z","nextGameId":"nhl-2026020499","lastGameId":"nhl-2026020481"},
+    "bisons": {"id":"bisons","name":"Buffalo Bisons","short":"Bisons","abbr":"BUF","league":"MiLB · Triple-A","tag":"AAA","season":"2026","phase":"offseason","record":"68-79","recordDetail":{"w":68,"l":79,"t":null,"otl":null},"standing":"7th in IL East","streak":"L2","stale":false,"asOf":"2026-12-09T16:01:56Z","nextGameId":null,"lastGameId":null}
   },
   "games": [
     {"id":"nhl-2026020074","team":"sabres","league":"NHL","seasonType":"regular","week":null,"date":"2026-10-10","startUTC":"2026-10-10T23:00:00Z","tbd":false,"home":true,"opponent":{"name":"Utah Mammoth","short":"Mammoth","abbr":"UTA","record":null},"venue":"KeyBank Center","tv":"MSG-B","line":null,"overUnder":null,"status":"final","score":{"us":1,"them":4},"result":"L","note":null},
@@ -63,6 +63,7 @@
     {"id":"nhl-2026020657","team":"sabres","league":"NHL","seasonType":"regular","week":null,"date":"2027-01-02","startUTC":"2027-01-03T00:00:00Z","tbd":false,"home":false,"opponent":{"name":"Tampa Bay Lightning","short":"Lightning","abbr":"TBL","record":null},"venue":"Benchmark International Arena","tv":"MSG-B","line":null,"overUnder":null,"status":"scheduled","score":null,"result":null,"note":null},
     {"id":"nfl-401873161","team":"bills","league":"NFL","seasonType":"regular","week":17,"date":"2027-01-03","startUTC":"2027-01-03T18:00:00Z","tbd":false,"home":false,"opponent":{"name":"Miami Dolphins","short":"Dolphins","abbr":"MIA","record":null},"venue":"Hard Rock Stadium","tv":"CBS","line":null,"overUnder":null,"status":"scheduled","score":null,"result":null,"note":null},
     {"id":"nhl-2026020674","team":"sabres","league":"NHL","seasonType":"regular","week":null,"date":"2027-01-04","startUTC":"2027-01-05T00:30:00Z","tbd":false,"home":true,"opponent":{"name":"Winnipeg Jets","short":"Jets","abbr":"WPG","record":null},"venue":"KeyBank Center","tv":"MSG-B","line":null,"overUnder":null,"status":"scheduled","score":null,"result":null,"note":null},
-    {"id":"nhl-2026020683","team":"sabres","league":"NHL","seasonType":"regular","week":null,"date":"2027-01-05","startUTC":"2027-01-06T00:30:00Z","tbd":false,"home":false,"opponent":{"name":"Boston Bruins","short":"Bruins","abbr":"BOS","record":null},"venue":"TD Garden","tv":"TNT","line":null,"overUnder":null,"status":"scheduled","score":null,"result":null,"note":null}
+    {"id":"nhl-2026020683","team":"sabres","league":"NHL","seasonType":"regular","week":null,"date":"2027-01-05","startUTC":"2027-01-06T00:30:00Z","tbd":false,"home":false,"opponent":{"name":"Boston Bruins","short":"Bruins","abbr":"BOS","record":null},"venue":"TD Garden","tv":"TNT","line":null,"overUnder":null,"status":"scheduled","score":null,"result":null,"note":null},
+    {"id":"nhl-2026020704","team":"sabres","league":"NHL","seasonType":"regular","week":null,"date":"2027-01-08","startUTC":"2027-01-09T00:00:00Z","tbd":false,"home":false,"opponent":{"name":"Columbus Blue Jackets","short":"Blue Jackets","abbr":"CBJ","record":null},"venue":"Nationwide Arena","tv":"MSG-B","line":null,"overUnder":null,"status":"scheduled","score":null,"result":null,"note":null}
   ]
 }
